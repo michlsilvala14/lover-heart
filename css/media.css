@@ -1,0 +1,9 @@
+@media screen and (max-width:390px){
+
+    body {
+        padding: 0 2rem;
+    }
+    body div {
+        width: 100%;
+    }
+}
